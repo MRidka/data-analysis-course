@@ -1,0 +1,47 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "1c36e52e-67d8-4395-809f-78622154f1ba",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "import math\n",
+    "\n",
+    "def summarise(numbers):\n",
+    "    n = len(numbers)\n",
+    "    mean = sum(numbers) / n\n",
+    "    sorted_nums = sorted(numbers)\n",
+    "    mid = n // 2\n",
+    "    median = sorted_nums[mid] if n % 2 != 0 else (sorted_nums[mid-1] + sorted_nums[mid]) / 2\n",
+    "    std = math.sqrt(sum((x - mean)**2 for x in numbers) / n)\n",
+    "    return {\"mean\": round(mean, 2), \"median\": median, \"std\": round(std, 2)}\n",
+    "\n",
+    "result = summarise([2, 4, 4, 4, 5, 5, 7, 9])\n",
+    "print(result)"
+   ]
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:base] *",
+   "language": "python",
+   "name": "conda-base-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.12.7"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}

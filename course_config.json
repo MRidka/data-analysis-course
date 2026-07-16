@@ -1,0 +1,12 @@
+{
+  "course": "data analysis",
+  "phase": 1,
+  "completed_lessons": [
+    "lesson1",
+    "lesson2"
+  ],
+  "settings": {
+    "theme": "dark",
+    "autosave": true
+  }
+}
